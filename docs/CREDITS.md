@@ -19,8 +19,8 @@ Imported baselines:
 ### Project team contributors
 
 - **Mohamed Bander**: project owner and lead developer.
-- **Adam Ehab**: team contributor.
 - **Mohamed Hany**: team contributor.
+- **Adam Ehab**: team contributor.
 - **Karim Mohamed**: team contributor.
 - **Ahmed Aymen**: team contributor.
 
